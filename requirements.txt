@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+plotly
+nltk
+vaderSentiment
+scikit-learn
+datasets
